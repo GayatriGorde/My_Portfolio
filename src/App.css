@@ -1,0 +1,107 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+
+.text-pink {
+  color: #fd0d71;
+}
+.btn-pink{
+  background-color: #fd0d71;
+
+}
+.bg-pink{
+  background-color: #fd0d71;
+}
+.icon-circle {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;   
+  border-radius: 50%;
+  text-decoration: none;
+  border: 2px solid #fd0d71;   
+}
+
+.icon-circle i {
+  color: #a71b68;             
+}
+
+.icon-circle:hover {
+  background-color: #fd0d71;   
+  transition: 0.3s ease;
+}
+
+.icon-circle:hover i {
+  color: #fffdfe;             
+}
+
+.btn-pink {
+  background-color:#ffffff; 
+  border: none;
+  color: #000;
+  transition: all 0.3s ease;
+}
+
+.btn-pink:hover {
+  background-color:  #fd0d71;
+  color: #000;
+}
+.project-card {
+  transition: all 0.35s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(255, 20, 147, 0.35);
+  border-color: #ff4d9d !important;
+}
+
+.project-card img {
+  transition: transform 0.4s ease;
+}
+
+.project-card:hover img {
+  transform: scale(1.08);
+}
+
+.technology span{
+  display: inline-block;
+  background-color: #f8f4f7;
+  color: #ee2a7c;
+  padding: 5px 10px;
+  margin: 4px 4px  0;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: bold;
+  
+
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}

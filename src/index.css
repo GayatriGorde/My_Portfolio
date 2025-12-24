@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  background-color: #000;   /* BLACK background */
+  color: white;
+}
+
+/* Home section */
+.home-section {
+  background-color: #000;   /* BLACK */
+  min-height: 100vh;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
